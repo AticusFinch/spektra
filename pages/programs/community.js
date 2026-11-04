@@ -163,32 +163,32 @@ const Community = () => {
           <div className={styles.programCoordinatorsContainer}>
             <p className={styles.programInfoCommunity}>
               {locale === "sr"
-                ? "Više informacija o tome kako izgleda sprovođenje ovih aktivnosti dostupno je na našim društvenim mrežama, ili kontaktiranjem asistentkinje Iskre."
-                : "More information on how these activities are carried out is available on our social media, or by contacting the assistant Iskra."}
+                ? "Više informacija o tome kako izgleda sprovođenje ovih aktivnosti dostupno je na našim društvenim mrežama, ili kontaktiranjem asistenta Vuka."
+                : "More information on how these activities are carried out is available on our social media, or by contacting the assistant Vuk."}
             </p>
             <div className={styles.programCoordinators}>
               <div className={styles.programCoordinator}>
                 <div className={styles.coordinatorImgContainer}>
                   <Image
-                    src={teamMembers[4].image}
-                    width={teamMembers[4].width}
-                    height={teamMembers[4].height}
-                    alt={teamMembers[4].name}
+                    src={teamMembers[1].image}
+                    width={teamMembers[1].width}
+                    height={teamMembers[1].height}
+                    alt={teamMembers[1].name}
                     className={styles.coordinatorImg}
                     objectFit="cover"
                     priority
                     placeholder="blur"
-                    blurDataURL={teamMembers[4].blurDataURL}
+                    blurDataURL={teamMembers[1].blurDataURL}
                   />
                 </div>
                 <div className={styles.coordinatorText}>
                   <div>
                     <h3 className={styles.coordinatorName}>
-                      {teamMembers[4].name}
+                      {teamMembers[1].name}
                     </h3>
                   </div>
                   <div className={styles.coordinatorContact}>
-                    <p>{teamMembers[4].email}</p>
+                    <p>{teamMembers[1].email}</p>
                   </div>
                 </div>
               </div>

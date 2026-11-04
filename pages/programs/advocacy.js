@@ -163,25 +163,25 @@ const Advocacy = () => {
               <div className={styles.programCoordinator}>
                 <div className={styles.coordinatorImgContainer}>
                   <Image
-                    src={teamMembers[6].image}
-                    width={teamMembers[6].width}
-                    height={teamMembers[6].height}
-                    alt={teamMembers[6].name}
+                    src={teamMembers[5].image}
+                    width={teamMembers[5].width}
+                    height={teamMembers[5].height}
+                    alt={teamMembers[5].name}
                     className={styles.coordinatorImg}
                     objectFit="cover"
                     priority
                     placeholder="blur"
-                    blurDataURL={teamMembers[6].blurDataURL}
+                    blurDataURL={teamMembers[5].blurDataURL}
                   />
                 </div>
                 <div className={styles.coordinatorText}>
                   <div>
                     <h3 className={styles.coordinatorName}>
-                      {teamMembers[6].name}
+                      {teamMembers[5].name}
                     </h3>
                   </div>
                   <div className={styles.coordinatorContact}>
-                    <p>{teamMembers[6].email}</p>
+                    <p>{teamMembers[5].email}</p>
                   </div>
                 </div>
               </div>

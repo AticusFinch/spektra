@@ -150,48 +150,48 @@ const Feminism = () => {
               <div className={styles.programCoordinator}>
                 <div className={styles.coordinatorImgContainer}>
                   <Image
-                    src={teamMembers[1].image}
-                    width={teamMembers[1].width}
-                    height={teamMembers[1].height}
-                    alt={teamMembers[1].name}
+                    src={teamMembers[4].image}
+                    width={teamMembers[4].width}
+                    height={teamMembers[4].height}
+                    alt={teamMembers[4].name}
                     className={styles.coordinatorImg}
                     priority
                     placeholder="blur"
-                    blurDataURL={teamMembers[1].blurDataURL}
+                    blurDataURL={teamMembers[4].blurDataURL}
                   />
                 </div>
                 <div className={styles.coordinatorText}>
                   <div>
                     <h3 className={styles.coordinatorName}>
-                      {teamMembers[1].name}
+                      {teamMembers[4].name}
                     </h3>
                   </div>
                   <div className={styles.coordinatorContact}>
-                    <p>{teamMembers[1].email}</p>
+                    <p>{teamMembers[4].email}</p>
                   </div>
                 </div>
               </div>
               <div className={styles.programCoordinator}>
                 <div className={styles.coordinatorImgContainer}>
                   <Image
-                    src={teamMembers[5].image}
-                    width={teamMembers[5].width}
-                    height={teamMembers[5].height}
-                    alt={teamMembers[5].name}
+                    src={teamMembers[7].image}
+                    width={teamMembers[7].width}
+                    height={teamMembers[7].height}
+                    alt={teamMembers[7].name}
                     className={styles.coordinatorImg}
                     priority
                     placeholder="blur"
-                    blurDataURL={teamMembers[5].blurDataURL}
+                    blurDataURL={teamMembers[7].blurDataURL}
                   />
                 </div>
                 <div className={styles.coordinatorText}>
                   <div>
                     <h3 className={styles.coordinatorName}>
-                      {teamMembers[5].name}
+                      {teamMembers[7].name}
                     </h3>
                   </div>
                   <div className={styles.coordinatorContact}>
-                    <p>{teamMembers[5].email}</p>
+                    <p>{teamMembers[7].email}</p>
                   </div>
                 </div>
               </div>
