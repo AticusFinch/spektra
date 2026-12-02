@@ -73,6 +73,19 @@ const Page = () => {
 
   const annualReports = [
     {
+      name: locale === "sr" ? "Godišnji izvještaj 2025" : "Annual Report 2025",
+      link:
+        locale === "sr"
+          ? "/files/annual-reports/2025.pdf"
+          : "/files/annual-reports/2025-en.pdf",
+      image:
+        locale === "sr"
+          ? "/images/report/mne/25-mne.jpg"
+          : "/images/report/eng/25-eng.jpg",
+      width: "300",
+      height: "200",
+    },
+    {
       name: locale === "sr" ? "Godišnji izvještaj 2024" : "Annual Report 2024",
       link:
         locale === "sr"
@@ -107,7 +120,7 @@ const Page = () => {
       image:
         locale === "sr"
           ? "/images/report/mne/22-mne.png"
-          : "/images/report/eng/22-mne.png",
+          : "/images/report/mne/22-mne.png",
       width: "300",
       height: "200",
     },
@@ -120,7 +133,7 @@ const Page = () => {
       image:
         locale === "sr"
           ? "/images/report/mne/20-mne.jpg"
-          : "/images/report/eng/20-mne.jpg",
+          : "/images/report/mne/20-mne.jpg",
       width: "300",
       height: "200",
     },
