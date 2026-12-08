@@ -210,9 +210,10 @@ const Page = () => {
                         src={report.image}
                         width={report.width}
                         height={report.height}
-                        alt={report.alt}
+                        alt={report.name}
                         objectFit="cover"
                         className={styles["report-image"]}
+                        unoptimized
                       />
                     </div>
                     <p className={styles["report-name"]}>{report.name}</p>
