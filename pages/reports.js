@@ -77,11 +77,11 @@ const Page = () => {
       link:
         locale === "sr"
           ? "/files/annual-reports/2025.pdf"
-          : "/files/annual-reports/2025-en.pdf",
+          : "/files/annual-reports/2025.pdf",
       image:
         locale === "sr"
           ? "/images/report/mne/25-mne.jpg"
-          : "/images/report/eng/25-eng.jpg",
+          : "/images/report/mne/25-mne.jpg",
       width: "300",
       height: "200",
     },
